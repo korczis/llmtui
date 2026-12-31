@@ -954,3 +954,7 @@ principles and layout are described in
 ## License
 
 [MIT](LICENSE)
+
+## AI agents
+
+This repository is supervised by Majordomus. An agent starts at [AGENTS.md](AGENTS.md).

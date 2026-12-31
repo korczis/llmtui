@@ -21,3 +21,5 @@ config.local.yaml
 
 # Local security review artifacts may contain sensitive exploit details.
 /security-review/
+.ai/local/
+.ai/repo/**/.tmp.*
